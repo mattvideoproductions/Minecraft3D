@@ -1,5 +1,8 @@
 # Minecraft 3D (v0.3.4)
 
+##   The NuMC 1.10 mod is NOT supported.
+For use with the NuMC 1.10 mod, use this version instead: [Minecraft3D NuMC](https://github.com/DutchxRuben/Minecraft3D/releases)
+
 > 🎬 **Watch it in action:** [Claude Reverse Engineered Two 3DS Games to Add Real 3D](https://youtu.be/o5iRKvXZEcY) (YouTube)
 
 A Luma3DS 3GX plugin that adds real stereoscopic 3D to **Minecraft: New Nintendo 3DS
